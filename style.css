@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+#navbar{
+    position:sticky;
+    top:0;
+    left:0;
+    z-index:100;
+    padding: 0.5rem 5rem;
+    background-color: rgb(196, 99, 99);
+
+}
+.navbar .navbar-brand{
+    font-size: 25px;
+    font-weight: 600;
+    font-style: oblique;
+    color: rgb(78, 3, 44) !important;
+}
+#navbarSupportedContent a{
+    color:white;
+    border-bottom: 2px;
+}
+#navbarSupportedContent a:hover{
+    border-bottom: 2px solid rgb(78, 3, 44) ;
+}
+#navbarSupportedContent button{
+    background-color: rgb(130, 55, 55);
+    width:8rem;
+    border-radius: 15px;
+    color:azure;
+}
+section{
+    width:100%;
+    min-height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#home{
+    background: linear-gradient(rgb(156, 128, 128,.3),rgb(52, 32, 32,.4)),url(img1.jpg);
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+}
+#home h1{
+    font-size: 90px;
+    color:rgb(220, 235, 108);
+    letter-spacing: 2px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#home p{
+    font-size:18px;
+    color:rgb(203, 245, 18);
+}
+#home .input-group{
+    width:40%;
+    height:45px;
+}
+.signin{
+    background: rgb(128, 15, 0) !important;
+    color:white !important;
+    box-shadow: 2px 4px 5px black;
+}
+#about{
+    background: linear-gradient(to right,rgb(221, 195, 129) 100%);
+}
+#about h1{
+    font-weight: 800;
+    font-size: 50px;
+    color: white;
+}
+#about p{
+    color:rgb(31, 23, 23);
+}
+
+#product{
+    background: rgb(224, 189, 189);
+    /* background: rgb(135, 116, 69); */
+}
+#product h1{
+    font-size: 50px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+#product img{
+    width:200px;
+    height:200px;
+    margin-top: 10px;
+}
+.card{
+    width:250px;
+    height:300px;
+    background: rgb(110, 78, 78) !important;
+    border:none !important;
+    border-radius:20px !important;
+    justify-content:center;
+    align-items: center;
+    margin:20px 60px;
+    box-shadow:15px 20px 20px rgba(47, 38, 38, 0.3),
+               inset 5px 5px 10px rgb(85, 33, 33);
+    overflow: hidden;
+}
+.card:hover{
+    box-shadow:inset 5px 5px 10px rgb(23, 23, 23,.3),
+               inset -4px -4px 10px rgb(85, 33, 33);
+    transition: .2s;
+}
+#contact img{
+    width:400px;
+}
+.box{
+    width:80% !important;
+    margin-top:10px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+#contact input{
+    margin:10px 0px;
+}
+#contact textarea{
+    margin:10px 0px;
+}
+footer{
+    width:100%;
+    height:30px;
+    background: rgb(56, 43, 43);
+    color:white;
+    margin-top: -30px;
+    text-align: center;
+    padding:3px;
+}
